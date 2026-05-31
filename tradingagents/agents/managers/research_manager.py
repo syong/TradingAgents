@@ -38,6 +38,9 @@ Here are your past reflections on mistakes:
 
 {instrument_context}
 
+Here are the underlying analyst research reports (price action, technical indicators such as RSI and moving averages, support/resistance levels, fundamentals, news, and sentiment). Ground your decision and the trader's plan in these concrete numbers, not just the debaters' paraphrases:
+{curr_situation}
+
 Here is the debate:
 Debate History:
 {history}"""
